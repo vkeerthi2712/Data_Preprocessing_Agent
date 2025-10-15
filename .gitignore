@@ -1,0 +1,32 @@
+Python / Environment Ignores
+#############################
+
+Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+
+Byte-compiled / optimal / runtime files
+pycache/
+*.pyc
+*.pyo
+
+Build artifacts
+dist/
+build/
+*.egg-info/
+
+Editor/OS Specific Files
+#########################
+
+Windows junk
+Thumbs.db
+Desktop.ini
+
+MacOS junk
+.DS_Store
+
+IDE specific files
+.vscode/
+
